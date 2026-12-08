@@ -39,6 +39,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   margin:0;font-family:var(--font-body);color:var(--ink);
@@ -124,6 +125,7 @@ a:hover{color:var(--primary-700)}
 .mobile-menu{
   display:flex;flex-direction:column;gap:4px;padding:8px 22px 22px;background:#fff;border-bottom:1px solid var(--line);
 }
+.mobile-menu[hidden]{display:none}
 .mobile-menu a{padding:12px 8px;font-weight:600;color:var(--ink-soft);border-bottom:1px solid var(--bg)}
 .mobile-menu a.btn{border:0;justify-content:center;margin-top:8px}
 

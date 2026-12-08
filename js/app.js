@@ -188,6 +188,7 @@
       );
     });
     scheduleEl.innerHTML = html.join("");
+    if (statusEl) statusEl.textContent = `Showing the next few days · ${C.timezoneLabel || "Eastern Time"}`;
     scheduleEl.querySelectorAll(".slot:not(:disabled)").forEach((b) =>
       b.addEventListener("click", () => {
         scheduleEl.querySelectorAll(".slot.selected").forEach((s) => s.classList.remove("selected"));
