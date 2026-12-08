@@ -1,0 +1,14 @@
+{
+  "name": "jem-behavioral-health",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JEM Behavioral Health — website + booking/notifications (Vercel serverless functions).",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}
