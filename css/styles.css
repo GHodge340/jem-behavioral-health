@@ -247,10 +247,15 @@ a:hover{color:var(--primary-700)}
 
 /* ============ STATEMENT ============ */
 .statement{position:relative;overflow:hidden;padding:120px 0}
-.statement::before{content:"";position:absolute;inset:0;z-index:0;
-  background:
-   linear-gradient(rgba(24,62,74,.72),rgba(18,46,57,.72)),
-   url('/assets/letters.jpg') center/cover no-repeat;
+/* Blurred photo layer — softens the "MENTAL HEALTH" blocks so the headline reads clearly */
+.statement::before{content:"";position:absolute;inset:-48px;z-index:0;
+  background:url('/assets/letters.jpg') center/115% auto no-repeat;
+  background-position:center 50%;
+  filter:blur(14px) saturate(1.05);
+}
+/* Crisp overlay above the blurred photo */
+.statement::after{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(24,62,74,.7),rgba(18,46,57,.8));
 }
 .statement-inner{position:relative;z-index:1;color:#fff;max-width:820px;text-align:center;margin:0 auto}
 .statement h2{color:#fff;font-size:clamp(1.8rem,3.6vw,2.9rem)}
