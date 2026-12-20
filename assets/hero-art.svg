@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" role="img" aria-label="Soft sunrise over calm rolling hills">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe4f5"/>
+      <stop offset=".55" stop-color="#dff0f4"/>
+      <stop offset="1" stop-color="#fdefdd"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9ae"/>
+      <stop offset=".55" stop-color="#ffd98a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc4d8"/>
+      <stop offset="1" stop-color="#5aa8c2"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e8fa6"/>
+      <stop offset="1" stop-color="#1d7288"/>
+    </linearGradient>
+    <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#175e70"/>
+      <stop offset="1" stop-color="#0f4e5f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="960" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="780" cy="360" r="300" fill="url(#sun)"/>
+  <circle cx="780" cy="360" r="96" fill="#ffd98a"/>
+
+  <!-- drifting clouds -->
+  <g fill="#ffffff" opacity=".85">
+    <ellipse cx="260" cy="210" rx="150" ry="34"/>
+    <ellipse cx="380" cy="185" rx="90" ry="26"/>
+    <ellipse cx="960" cy="150" rx="120" ry="28"/>
+    <ellipse cx="900" cy="172" rx="70" ry="20"/>
+    <ellipse cx="520" cy="90" rx="80" ry="18" opacity=".7"/>
+  </g>
+
+  <!-- distant birds -->
+  <g stroke="#5b8797" stroke-width="5" fill="none" stroke-linecap="round" opacity=".75">
+    <path d="M430 250 q16 -14 32 0 q16 -14 32 0"/>
+    <path d="M520 300 q12 -11 24 0 q12 -11 24 0"/>
+  </g>
+
+  <!-- rolling hills -->
+  <path d="M0 640 Q 300 480 640 620 T 1200 600 V 960 H 0 Z" fill="url(#hill1)"/>
+  <path d="M-50 760 Q 350 590 760 740 T 1260 730 V 960 H -50 Z" fill="url(#hill2)"/>
+  <path d="M-80 880 Q 420 730 900 860 T 1300 850 V 960 H -80 Z" fill="url(#hill3)"/>
+
+  <!-- sun reflection strip on the first hill -->
+  <ellipse cx="780" cy="600" rx="240" ry="26" fill="#ffffff" opacity=".18"/>
+
+  <!-- soft foreground glow -->
+  <rect y="700" width="1200" height="260" fill="url(#glow)"/>
+</svg>

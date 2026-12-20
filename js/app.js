@@ -295,24 +295,16 @@
       if (!res.ok) {
         statusEl.className = "form-status err";
         const f = payload.fields || {};
-        const contact =
-          `Thank you, ${f.name || "friend"} — your details have been noted. ` +
-          `As the automatic notification service is currently offline, ` +
-          `please connect directly right away so nothing is missed:`;
         statusEl.innerHTML =
-          `<div style="margin-top:6px">${esc(contact)}</div>` +
+          `<div style="margin-top:6px">Thanks, ${esc(f.name || "friend")} — as the automatic message service is currently offline, ` +
+          `please reach the office directly so nothing is missed.</div>` +
           `<div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">` +
-          `<a class="btn btn-primary btn-sm" href="tel:+17042676905">(704) 267-6905</a>` +
-          `<a class="btn btn-outline btn-sm" target="_blank" rel="noopener" href="https://wa.me/17042676905?text=${encodeURIComponent(
-            `Hi Vanessa, I just submitted a ${kind} request on your website: ` +
-            (f.name || "") + " - " + (f.phone || "") + " " + (f.type || "")
-          )}">WhatsApp us</a>` +
-          `<a class="btn btn-outline btn-sm" href="mailto:vgraham2782@gmail.com?subject=JEM%20Booking%20Request&body=${encodeURIComponent(
-            (f.name || "") + "\n" + (f.phone || "") + "\n" + (f.email || "") + "\nType: " + (f.type || "") + "\nDate/Time: " + (f.date || "") + " " + (f.selectedSlot || "") + "\n\n" + (f.message || "")
-          )}">Email</a></div>` +
-          (kind === "emergency"
-            ? `<div style="margin-top:10px"><strong>Immediate risk? Call or text 988, or dial 911.</strong></div>`
-            : "");
+          `<a class="btn btn-primary btn-sm" href="${JBH.contact.officeTel}">${JBH.contact.officePhone}</a>` +
+          `<a class="btn btn-outline btn-sm" href="${JBH.contact.tel}">${JBH.contact.phone} (direct)</a>` +
+          `<a class="btn btn-outline btn-sm" href="mailto:${JBH.contact.email}?subject=JEM%20Booking%20Request&body=${encodeURIComponent(
+            (f.name || "") + "\n" + (f.phone || "") + "\nType: " + (f.type || "") + "\nDate/Time: " + (f.date || "") + " " + (f.selectedSlot || "") + "\n\n" + (f.message || "")
+          )}">Email ${JBH.contact.email}</a></div>` +
+          `<div style="margin-top:10px"><strong>In crisis?</strong> Call or text 988, or dial 911. JEM is a telehealth-only practice and does not provide same-day or emergency care.</div>`;
         if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = submitBtn.dataset.label || "Request My Appointment"; }
       }
     });
@@ -323,13 +315,6 @@
     const b = bookingForm.querySelector("button[type=submit]");
     if (b) b.dataset.label = "Request My Appointment";
     bindForm(bookingForm, document.getElementById("bookingStatus"), C.endpoints.notify, "booking");
-  }
-
-  const emForm = document.getElementById("emergencyForm");
-  if (emForm) {
-    const b = emForm.querySelector("button[type=submit]");
-    if (b) b.dataset.label = "Pay & Request Emergency Session";
-    bindForm(emForm, document.getElementById("emergencyStatus"), C.endpoints.emergency, "emergency");
   }
 
   /* ---------- init ---------- */

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Soft abstract waves">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e93ab"/>
+      <stop offset=".55" stop-color="#1d7288"/>
+      <stop offset="1" stop-color="#14475a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-100 780 C 250 700 550 880 900 790 S 1500 680 1900 800" stroke="#ffffff" stroke-opacity=".22" stroke-width="26"/>
+    <path d="M-100 880 C 300 800 600 980 950 880 S 1550 770 1900 900" stroke="#a8e3ec" stroke-opacity=".25" stroke-width="18"/>
+    <path d="M-100 980 C 280 910 620 1080 980 980 S 1580 880 1900 1000" stroke="#ffd98a" stroke-opacity=".30" stroke-width="14"/>
+    <path d="M-100 300 C 300 240 700 360 1100 290 S 1600 230 1900 310" stroke="#ffffff" stroke-opacity=".12" stroke-width="30"/>
+  </g>
+  <circle cx="1420" cy="300" r="150" fill="#ffd98a" fill-opacity=".28"/>
+  <circle cx="1420" cy="300" r="80" fill="#ffd98a" fill-opacity=".35"/>
+</svg>
